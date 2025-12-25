@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "264427861588",
+    "project_id": "smart-mcq-app",
+    "storage_bucket": "smart-mcq-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264427861588:android:262bf04a5ee78480fe1fc1",
+        "android_client_info": {
+          "package_name": "com.example.smart_mcq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2ayPmYV1Idk2E48ErV2Wa7rPa-hVTWK4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
